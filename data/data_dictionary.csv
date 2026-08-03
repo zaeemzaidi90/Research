@@ -1,0 +1,25 @@
+variable_name,domain,data_type,unit,collection_timepoint,instrument_or_method,notes
+participant_id,metadata,string,NA,all,study-assigned ID,unique anonymized identifier
+group_assignment,metadata,categorical,NA,baseline,randomization log,YOGA_PLUS_TRAINING or TRAINING_ONLY
+sport_type,metadata,categorical,NA,baseline,self-report/coach verification,stratification factor
+sex,metadata,categorical,NA,baseline,self-report,stratification factor
+baseline_performance_tertile,metadata,categorical,NA,baseline,computed from baseline tests,stratification factor
+age_years,metadata,numeric,years,baseline,self-report,eligibility descriptor
+restq_total,recovery,numeric,score,week0_week6_week12_week16,RESTQ-Sport,higher/lower interpreted per scoring manual
+hooper_total,recovery,numeric,score,daily,Hooper Index,sum of component ratings
+psqi_global,recovery,numeric,score,week0_week6_week12_week16,PSQI,global sleep quality score
+hrv_rmssd,recovery,numeric,ms,daily,validated chest strap or ECG,morning seated/supine standardized capture
+resting_hr,recovery,numeric,bpm,daily,validated HR monitor,morning standardized capture
+ck,recovery_biomarker,numeric,U/L,week0_week6_week12,venous blood,creatine kinase
+crp,recovery_biomarker,numeric,mg/L,week0_week6_week12,venous blood,C-reactive protein
+il6,recovery_biomarker,numeric,pg/mL,week0_week6_week12,venous blood,interleukin-6
+cortisol_testosterone_ratio,recovery_biomarker,numeric,ratio,week0_week6_week12,venous blood,hormonal stress marker
+cmj_height,performance,numeric,cm,week0_week6_week12_week16,force plate/contact mat,countermovement jump
+sprint20m_time,performance,numeric,seconds,week0_week6_week12_week16,timed sprint gates,20 meter sprint
+agility_time,performance,numeric,seconds,week0_week6_week12_week16,validated agility test,sport-appropriate protocol
+sport_endurance_score,performance,numeric,score_or_time,week0_week6_week12_week16,sport-specific test,protocol documented by sport
+injury_incidence,secondary,categorical,NA,weekly,medical/team log,new injury yes/no
+days_missed,secondary,numeric,days,weekly,team training log,days missed due to injury/illness
+session_rpe,training_load,numeric,CR10,each_training_session,Borg CR10,recorded within 30 min post session
+yoga_attendance,adherence,categorical,NA,each_yoga_session,attendance log,present or absent
+adverse_event,monitoring,categorical,NA,each_session,safety report,record event class and severity
